@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .box {
+        width: 200px;
+        height: 200px;
+        background-color: red;
+        position: relative;
+        top: 100px;
+        left: 100px;
+      }
+      .box1 {
+        width: 50px;
+        height: 25px;
+        background-color: yellow;
+        position: absolute;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- position (vi tri): kien thuc lien quan den vi tri cua cac phan tu  -->
+    <!-- vi tri mac dinh la static (dung yen) - khong su dung duoc top right bottom left-->
+    <!-- 
+     4 vi tri hay su dung:
+     + fixed
+     + relative
+     + absolute
+     + sticky
+     -->
+    <!-- relative : giong voi static nhung su dung duoc top right bottom left -->
+    <!-- absolute: dua vao vi tri cua the cha (neu khong co se dua vao the body) -->
+    <div class="box">
+      <div class="box1"></div>
+    </div>
+  </body>
+</html>
